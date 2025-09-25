@@ -1,0 +1,5 @@
+{
+  "name": "Echo: Psychosomatic Digital Twin",
+  "description": "An application to monitor and improve mental health by collecting and analyzing behavioral and physiological data. It provides personalized insights, advice, and counselor recommendations to help users understand their psychosomatic state.",
+  "requestFramePermissions": []
+}
